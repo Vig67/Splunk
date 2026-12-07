@@ -39,4 +39,10 @@ table – displays selected fields in a table.
 sort – arranges search results in ascending or descending order.
 
 
+Week 2
+Splunk Query Language and Data Analysis
+Drill eval, where, if, case, coalesce and rex.
+Write 10 searches that create calculated fields.
 
+Drill timechart, chart, dedub, bin and streastats. 
+Campare day 1 and day 2
