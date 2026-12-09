@@ -39,13 +39,22 @@ table – displays selected fields in a table.
 sort – arranges search results in ascending or descending order.
 
 
+
+
+
+
 Week 2
 Splunk Query Language and Data Analysis
 Drill eval, where, if, case, coalesce and rex.
 Write 10 searches that create calculated fields.
 
+
+
 Day 1 
-I was learning and practising Splunk Search Processing Language (SPL), with particular attention to creating calculated fields and extracting useful information from log data.
+I was learning and practising Splunk Search Processing Language (SPL), 
+with particular attention to creating calculated fields and extracting useful information from log data.
+
+
 I worked on the following SPL commands:
 
 eval: Used to create calculated fields and perform calculations.
@@ -60,8 +69,15 @@ coalesce: Used to handle missing field values by selecting the first available v
 
 rex: Used to extract specific information from raw log events using regular expressions.
 
-The practical exercise involved writing 10 SPL searches using the uploaded datasets, including access logs, security logs, vendor sales logs and product price data.
-I improved my understanding of how to manipulate and analyse data in Splunk. I also learned how to extract information from raw logs, create new fields, perform calculations and classify events based on different conditions.
+
+
+The practical exercise involved writing 10 SPL searches using the uploaded datasets, 
+including access logs, security logs, vendor sales logs and product price data.
+I improved my understanding of how to manipulate and analyse data in Splunk. 
+I also learned how to extract information from raw logs, create new fields, 
+perform calculations and classify events based on different conditions.
+
+
 
 Day 2
 Drill timechart, chart, dedub, bin and streastats. 
@@ -69,15 +85,27 @@ Drill timechart, chart, dedub, bin and streastats.
 focused on understanding and applying the following SPL commands:
 
 timechart: Used to analyse data trends over time and display results in charts.
+
 chart: Used to organise and compare data through statistical tables.
+
 dedup: Used to remove duplicate records and identify unique values.
+
 bin: Used to group numerical values or timestamps into specific intervals.
+
 streamstats: Used to calculate running statistics across events as they are processed.
 
 The practical exercise involved writing 10 SPL searches using the uploaded datasets, particularly the web access logs and security logs.
 
-The searches focused on analysing website traffic, comparing HTTP response codes, identifying unique IP addresses, grouping events into time intervals and calculating running request counts and moving averages.
-I improved my understanding of how to analyse log data using Splunk. I learned how to identify traffic patterns, compare results, remove duplicate entries, group events into intervals and calculate running statistics.
+The searches focused on analysing website traffic, comparing HTTP response codes, 
+identifying unique IP addresses, grouping events into time intervals and calculating 
+running request counts and moving averages.
+
+
+I improved my understanding of how to analyse log data using Splunk.
+I learned how to identify traffic patterns, compare results, remove duplicate entries, 
+group events into intervals and calculate running statistics.
+
+
 
 Campare day 1 and day 2 
 
